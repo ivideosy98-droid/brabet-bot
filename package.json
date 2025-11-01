@@ -1,0 +1,25 @@
+{
+  "name": "brabet-bot-server",
+  "version": "1.0.0",
+  "description": "Servidor de Automação de Apostas Brabet Double",
+  "main": "brabet_bot_server.js",
+  "scripts": {
+    "start": "node brabet_bot_server.js",
+    "dev": "node brabet_bot_server.js"
+  },
+  "keywords": [
+    "brabet",
+    "double",
+    "automacao",
+    "apostas"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "ws": "^8.14.2",
+    "crypto-js": "^4.1.1",
+    "puppeteer": "^21.1.1"
+  }
+}
